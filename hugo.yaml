@@ -3,6 +3,11 @@ locale: zh-CN
 title: lan 的技术笔记
 theme: PaperMod
 enableRobotsTXT: true
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
 params:
   env: production
   description: 记录学习与研究的技术笔记
@@ -13,6 +18,17 @@ params:
   ShowCodeCopyButtons: true
   ShowToc: true
   math: true
+  ShowWordCount: true
+  ShowPostNavLinks: true
+  ShowShareButtons: true
+  homeInfoParams:
+    Title: "你好，我是 lan 👋"
+    Content: "这里记录我的技术学习与研究笔记：AirFormer 空气质量时空建模、云服务器折腾、踩坑记录。每篇尽量解决一个具体问题。"
+  socialIcons:
+    - name: github
+      url: "https://github.com/livepass"
+    - name: rss
+      url: "/index.xml"
 markup:
   goldmark:
     renderer:
@@ -31,10 +47,18 @@ menu:
       name: 文章
       url: /posts/
       weight: 10
+    - identifier: archives
+      name: 归档
+      url: /archives/
+      weight: 15
     - identifier: tags
       name: 标签
       url: /tags/
       weight: 20
+    - identifier: search
+      name: 搜索
+      url: /search/
+      weight: 25
     - identifier: about
       name: 关于
       url: /about/
